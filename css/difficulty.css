@@ -1,0 +1,39 @@
+h3{
+    color:#6757d9;
+    font-size: 2.2rem;
+    margin-bottom: 70px;
+}
+button{
+    background-color: #fff;
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 15px;
+    border:none;
+    border-radius: 20px;
+     text-decoration: none;
+    color: #6757d9;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+}
+button:hover{
+    background-color: #6757d9;
+    color: #fff;
+}
+a{
+    text-decoration: none;
+    margin-top: 20px;
+    border: 2px solid #6757d9;
+    padding:8px 15px;
+    border-radius: 15px;
+    color: #6757d9;
+    font-size: 1rem;
+    background-color: #eeedfb;
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+}
+a:hover{
+    background-color: #6757d9;
+    color: #fff;
+}
